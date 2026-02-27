@@ -1,0 +1,11 @@
+{
+  "pose_json": "data/poses/pitch_pose.json",
+  "fps": 24.0,
+  "handedness_guess": "left",
+  "release_frame_idx": 92,
+  "wrist_x_extreme_local_index": 89,
+  "omega_proxy_rad_per_s": 0.7764710187911987,
+  "lever_arm_norm": 0.29077377915382385,
+  "velocity_proxy": 0.22577741253733663,
+  "extension_norm": 0.8958410620689392
+}
